@@ -1,4 +1,5 @@
-# Inventory-Management-System
+# Dynamic Inventory and Demand Analysis System (Advanced SQL)
+
 MySQL 8 does the analytics (views, CTEs, window functions, procedures, triggers) → Spring Boot exposes REST APIs → React dashboard + chatbot.
 
 ```mermaid
